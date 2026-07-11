@@ -1,0 +1,327 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.header{
+    width:100%;
+    height:80px;
+    padding:2% 5%;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow:0 0 8px grey;
+    background-color:rgb(147, 151, 145);
+}
+.header i{
+    font-size:25px;
+    cursor:pointer;
+    display:none;
+}
+.header .links{
+    display:flex;
+    gap:20px;
+}
+.header .links a{
+    text-decoration: none;
+    color:rgb(3,1,5);
+    font-weight: 20px;
+}
+.header h2{
+    color:green;
+}
+.header h2 span{
+    color:orange;
+}
+.hero-section{
+    width:100%;
+    height:100vh;
+    padding:20px 5%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:2em;
+}
+.hero-section .left{
+    width:50%;
+    height: 100%;
+    display:flex;
+    align-items:start;
+    justify-content: start;
+    gap:2em;
+    flex-direction:column;
+}
+.hero-section .left .slogan-text{
+    font-weight: 20;
+    padding: 2%;
+    background-color: rgba(101,175,221,0.266);
+    color:blue;
+    border-radius:10px;
+    display:flex;
+    align-items:left;
+    justify-content:left;
+}
+.hero-section .left h2{
+    font-size:3em;
+}
+.hero-section .left span{
+    color:blue;
+}
+.hero-section .left .text{
+    color:black;
+    line-height:2;
+    font-size:1.1rem;
+}
+.hero-section .left button{
+    padding:2%;
+    background-color: rgb(85,85,247);
+    color:white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.hero-section .right{
+    height:100%;
+    width:50%;
+    display:flex;
+    background-image: url('picture2.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+.about-container{
+    width: 100%;
+    padding: 25px 5%;
+    background:#ddd;
+}
+.about-container .title{
+    width:100%;
+    height:100px;
+    display:flex;
+    align-items: center;
+}
+.about-container .title h1{
+    font-size:3em;
+    background:linear-gradient(210deg,orange,orangered);
+    color: transparent;
+    background-clip: text;
+}
+.about-container .information{
+    width:100%;
+    height:350px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:2em;
+    margin-bottom: 2em;
+}
+.about-container .information .left{
+    flex:1;
+    height:100%;
+    background:url('picture2.webp');
+    background-size: cover;
+    border-radius: 10px;
+}
+.about-container .information .right{
+    flex:1;
+    height:100%;
+    display:flex-direction;
+    align-items: start;
+    justify-content: start;
+    gap:1.5em;
+}
+.about-container .information:nth-child(3){
+    flex-direction: row-reverse;
+}
+.services-container
+{
+    width:100%;
+    padding:25px 5%;
+    background: #fff;
+}
+.services-container .title
+{
+    width:100%;
+    height:100px;
+    display:flex;
+    align-items: center;
+}
+.services-container .title h1
+{
+    font-size:3em;
+    background:linear-gradient(120deg,orange,orangered);
+    color: transparent;
+    background-clip: text;
+}
+.services-container .card-container
+{
+    width:100%;
+    padding:20px 0;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap:wrap;
+    gap:1em 2em;
+}
+.services-container .card-container .card
+{
+    width:25%;
+    height: 350px;
+    border-radius: 8px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap:1em;
+    overflow:hidden;
+    cursor:pointer;
+    background: #fff;
+}
+.services-container .card-container .card img
+{
+    width: 100%;
+    height: 120px;
+    object-fit: cover;      
+}
+.services-container .card-container .card p
+{
+  padding: 0 4%;
+  text-align: justify;
+  font-size: 13px;
+  line-height: 22px;
+}
+.services-container .card-container .card:hover
+{
+    box-shadow: 0 0 15px gray;
+}
+.footer-container{
+    width:100%;
+    height:300px;
+    background:#222;
+    padding:20px 5%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:1em;
+}
+.footer-container .col-3{
+    width:35%;
+    height:100%;
+    color: #fff;
+    display:flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap:1em;
+}
+.footer-container .col-2{
+    width:20%;
+    height:100%;
+    color: #fff;
+    display:flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap:1em;
+    margin:10px;
+}
+.footer-container .col-2 p{
+    transition: all ease-in(10px);
+    cursor:pointer;
+}
+.footer-container .col-2 p:hover{
+    transform: translateX(10px);
+    color: yellowgreen;
+}
+.footer-caption{
+    width:100%;
+    height:50px;
+    background:black;
+    color:white;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-weight:550;
+}
+@media screen and (max-width: 550px){
+    .header{
+        background:red;
+    }
+    .header .links{
+        display:none;
+    }
+    .header i{
+        display:block;
+    }
+    .hero-section{
+        height:900px;
+        flex-direction: column;
+    }
+    .hero-section .left{
+        height: 50%;
+        width:100%;
+    }
+    .hero-section .left h1{
+        font-size:2em;
+    }
+    .hero-section .right{
+        height:50%;
+        width:100%;          
+    }
+    .about-container .title h1{
+        font-size:2em;
+    }
+    .about-container .information{
+        height:700px;
+        flex-direction: column;
+    }
+    .about-container .information .left{
+        width:100%;
+        height:50%;
+    }
+    .about-container .information .right{
+        width:100%;
+        height:50%;
+    }
+    .about-container .information:nth-child(3){
+    flex-direction: column-reverse;
+    }
+    .services-container .title h1
+     {
+        font-size: 2em;
+     }   
+
+    .services-container .card-container
+     {
+        flex-direction: column;
+     }
+     .services-container .card-container .card
+     {
+        width: 100%;
+     }
+     .footer-container
+     {
+        flex-wrap: wrap;
+        height: 600px;
+        display: flex;
+        align-items: start;
+        justify-content: start;
+     }
+     .footer-container .col-3
+     {
+        width: 45%;
+        height: auto;
+     }
+     .footer-container .col-2
+     {
+        width: 45%;
+        height: auto;
+        margin: 0;
+     }
+     .footer-container .col-3 p:nth-child(3)
+     {
+        display: none;
+     }
+
+}
